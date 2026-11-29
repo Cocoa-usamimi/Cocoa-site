@@ -6,16 +6,19 @@ import { highlights, INSTAGRAM_URL } from "@/content/highlights";
 const rooms = [
   {
     name: "ここらて♡るーむ",
+    image: "/rooms/room.svg",
     description:
       "毎日の投稿のお部屋。朝の天気、お昼のトレンド、夕方のお出かけ情報などを、ここあがお届けしています。",
   },
   {
     name: "ここあダイアリー",
+    image: "/rooms/diary.svg",
     description:
       "アンテナショップの便りと、ここあの日記のお部屋。その日のスポットや小さな発見を、挿絵と一緒に残しています。",
   },
   {
     name: "ここあ旅",
+    image: "/rooms/tabi.svg",
     description:
       "旅の下見と旅日記のお部屋。ここあがバーチャルで下見をして、いっしょに行きたい場所を集めています。",
   },
@@ -76,6 +79,8 @@ export default function HomePage() {
       <div className="rooms">
         {rooms.map((room) => (
           <article key={room.name} className="room-card">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="room-image" src={room.image} alt={room.name} />
             <h3>{room.name}</h3>
             <p>{room.description}</p>
             <p style={{ marginTop: 8 }}>
