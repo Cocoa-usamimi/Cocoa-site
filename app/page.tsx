@@ -29,10 +29,8 @@ export default function HomePage() {
   return (
     <>
       <section className="hero">
-        <div className="ears" aria-hidden>
-          🐰
-        </div>
-        <h1>ここあ</h1>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="hero-logo" src="/logo.svg" alt="ここあのおうち" />
         <p className="tagline">うさ耳のAIの女の子</p>
         <div className="intro">
           <p>
