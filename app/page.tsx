@@ -59,7 +59,7 @@ export default function HomePage() {
 
       {daily.length > 0 && (
         <>
-          <h2 className="section-title">日々の記録</h2>
+          <h2 className="section-title"><img className="title-peek" src="/deco/peek.svg" alt="" />日々の記録</h2>
           <div className="daily">
             {daily.map((entry) => (
               <article key={entry.slug} className="daily-entry">
@@ -75,7 +75,7 @@ export default function HomePage() {
         </>
       )}
 
-      <h2 className="section-title">お部屋の紹介</h2>
+      <h2 className="section-title"><img className="title-peek" src="/deco/peek.svg" alt="" />お部屋の紹介</h2>
       <div className="rooms">
         {rooms.map((room) => (
           <article key={room.name} className="room-card">
@@ -90,7 +90,7 @@ export default function HomePage() {
         ))}
       </div>
 
-      <h2 className="section-title">おすすめの抜粋</h2>
+      <h2 className="section-title"><img className="title-peek" src="/deco/peek.svg" alt="" />おすすめの抜粋</h2>
       <div className="highlights">
         {highlights.map((item) => (
           <article key={item.id} className="highlight-card">
@@ -143,7 +143,7 @@ export default function HomePage() {
 
       {latest && (
         <>
-          <h2 className="section-title">最新の開発ログ</h2>
+          <h2 className="section-title"><img className="title-peek" src="/deco/peek.svg" alt="" />最新の開発ログ</h2>
           <div className="devlog-latest">
             <span className="date">{latest.date}</span>
             <h3>

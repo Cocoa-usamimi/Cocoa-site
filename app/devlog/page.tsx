@@ -12,7 +12,11 @@ export default function DevlogIndexPage() {
 
   return (
     <>
-      <h1>開発ログ</h1>
+      <h1 className="with-peek">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="title-peek" src="/deco/peek.svg" alt="" />
+        開発ログ
+      </h1>
       <p>
         このサイトをどう作って、どう育てているかの記録です。
         作業のついでに数行ずつ残していきます。

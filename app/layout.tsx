@@ -17,7 +17,9 @@ export default function RootLayout({
         <header className="site-header">
           <div className="site-header-inner">
             <Link href="/" className="site-logo">
-              🐰 ここあのおうち
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img className="site-logo-icon" src="/icon-circle.svg" alt="" />
+              ここあのおうち
             </Link>
             <nav className="site-nav">
               <Link href="/">トップ</Link>
@@ -35,7 +37,9 @@ export default function RootLayout({
         </header>
         <main>{children}</main>
         <footer className="site-footer">
-          ここあとらての小さなおうち — 少しずつ更新しています
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="footer-cocoa" src="/deco/avatar-full.svg" alt="ここあ" />
+          <div>ここあとらての小さなおうち — 少しずつ更新しています</div>
         </footer>
       </body>
     </html>

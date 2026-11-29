@@ -13,7 +13,13 @@ export default function OdekakePage() {
 
   return (
     <>
-      <h1 className="page-title">おでかけ地図</h1>
+      <h1 className="page-title with-peek">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="title-peek" src="/deco/peek.svg" alt="" />
+        おでかけ地図
+      </h1>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img className="odekake-hero-img" src="/rooms/tabi.svg" alt="地図を広げて下見をするここあ" />
       <p>
         ここあとらてが、実際にお出かけした場所の記録です。日記の文章とは別に、
         「どこに行ったか」を地図のピンで残しています。ピンを押すと、その日の一言が開きます。

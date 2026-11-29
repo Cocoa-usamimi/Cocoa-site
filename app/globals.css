@@ -51,6 +51,43 @@ a:hover {
   font-weight: 700;
   color: var(--ink);
   font-size: 1.05rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.site-logo-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.title-peek {
+  height: 1.7em;
+  width: auto;
+  vertical-align: -0.45em;
+  margin-right: 6px;
+}
+.with-peek {
+  display: flex;
+  align-items: center;
+}
+.footer-cocoa {
+  height: 110px;
+  width: auto;
+  margin-bottom: 6px;
+}
+.odekake-hero-img {
+  float: right;
+  width: 168px;
+  height: auto;
+  border-radius: 12px;
+  margin: 0 0 10px 14px;
+}
+@media (max-width: 560px) {
+  .odekake-hero-img {
+    float: none;
+    display: block;
+    margin: 0 auto 12px;
+  }
 }
 .site-logo:hover {
   text-decoration: none;

@@ -36,7 +36,11 @@ export default async function DevlogPostPage({
         <Link href="/devlog">← 開発ログ一覧</Link>
       </p>
       <span className="post-date">{post.date}</span>
-      <h1>{post.title}</h1>
+      <h1 className="with-peek">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="title-peek" src="/deco/peek.svg" alt="" />
+        {post.title}
+      </h1>
       <div
         className="post-body"
         dangerouslySetInnerHTML={{ __html: post.html }}
