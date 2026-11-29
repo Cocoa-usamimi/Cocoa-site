@@ -46,6 +46,8 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 6px;
 }
 .site-logo {
   font-weight: 700;
@@ -96,6 +98,11 @@ a:hover {
   display: flex;
   gap: 18px;
   font-size: 0.95rem;
+  flex-wrap: wrap;
+}
+.site-nav a,
+.site-logo {
+  white-space: nowrap;
 }
 
 main {
