@@ -21,6 +21,7 @@ export default function RootLayout({
             </Link>
             <nav className="site-nav">
               <Link href="/">トップ</Link>
+              <Link href="/odekake">おでかけ地図</Link>
               <Link href="/devlog">開発ログ</Link>
               <a
                 href="https://www.instagram.com/cocoa_usamimi/"

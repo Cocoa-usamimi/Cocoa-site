@@ -263,6 +263,51 @@ main {
   border-radius: 6px;
   font-size: 0.9em;
 }
+.page-title {
+  font-size: 1.5rem;
+  margin: 8px 0 12px;
+}
+
+.map-wrap {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 18px 0 8px;
+}
+.map-canvas {
+  height: 480px;
+  width: 100%;
+  background: var(--pink-soft);
+}
+.map-pin-wrap {
+  background: transparent;
+  border: none;
+}
+.map-pin {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--pink);
+  border: 2px solid #fff;
+  box-shadow: 0 1px 5px rgba(74, 53, 64, 0.35);
+  color: #fff;
+  font-size: 15px;
+  line-height: 26px;
+  text-align: center;
+}
+.leaflet-popup-content {
+  font-family: inherit;
+  line-height: 1.6;
+}
+.map-popup-date {
+  color: var(--muted);
+  font-size: 0.85em;
+}
+.odekake-day h3 {
+  margin: 18px 0 8px;
+  font-size: 1.05rem;
+}
+
 .post-date {
   color: var(--muted);
   font-size: 0.9rem;
