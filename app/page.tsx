@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllDevlogPosts, getLatestDevlogPost } from "@/lib/devlog";
+import { getAllDailyEntries } from "@/lib/daily";
 import { highlights, INSTAGRAM_URL } from "@/content/highlights";
 
 const rooms = [
@@ -23,6 +24,7 @@ const rooms = [
 export default function HomePage() {
   const latest = getLatestDevlogPost();
   const devlogCount = getAllDevlogPosts().length;
+  const daily = getAllDailyEntries();
 
   return (
     <>
@@ -53,6 +55,24 @@ export default function HomePage() {
           Instagram @cocoa_usamimi
         </a>
       </section>
+
+      {daily.length > 0 && (
+        <>
+          <h2 className="section-title">日々の記録</h2>
+          <div className="daily">
+            {daily.map((entry) => (
+              <article key={entry.slug} className="daily-entry">
+                <span className="date">{entry.date}</span>
+                <h3>{entry.title}</h3>
+                <div
+                  className="daily-body"
+                  dangerouslySetInnerHTML={{ __html: entry.html }}
+                />
+              </article>
+            ))}
+          </div>
+        </>
+      )}
 
       <h2 className="section-title">お部屋の紹介</h2>
       <div className="rooms">

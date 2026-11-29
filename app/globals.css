@@ -183,6 +183,29 @@ main {
   font-size: 0.88rem;
 }
 
+.daily {
+  display: grid;
+  gap: 12px;
+}
+.daily-entry {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 20px;
+}
+.daily-entry .date {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.daily-entry h3 {
+  margin: 2px 0 6px;
+  font-size: 1.05rem;
+}
+.daily-entry .daily-body p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
 .devlog-latest {
   background: var(--pink-soft);
   border: 1px solid var(--border);
