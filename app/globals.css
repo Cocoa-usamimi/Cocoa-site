@@ -356,3 +356,32 @@ main {
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+.insta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 24px;
+}
+.insta-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.insta-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.insta-body {
+  padding: 14px 18px 18px;
+}
+.insta-body h3 {
+  margin: 4px 0 8px;
+  font-size: 1.05rem;
+}
+.insta-caption {
+  white-space: pre-wrap;
+  margin: 0 0 10px;
+}
